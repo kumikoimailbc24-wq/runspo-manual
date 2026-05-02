@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ランスポ営業メール 即引きリファレンス v1.0 light</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside id="toc">
+    <h2>目次</h2>
+    <div id="toc-list">
+<a href="#_1" class="toc-h1">ランスポ営業メール 即引きリファレンス（人間用）</a>
+<a href="#1" class="toc-h2">1. ⚠️ 送信前チェックリスト（命綱）</a>
+<a href="#2-4" class="toc-h2">2. 4垢構成と役割</a>
+<a href="#3-mai-chika" class="toc-h2">3. 初回テンプレ（mai / chika）</a>
+<a href="#4-6" class="toc-h2">4. 反応6種 → 次の一手</a>
+<a href="#5-ec" class="toc-h2">5. 商品・価格・送料・クーポン・EC</a>
+<a href="#6" class="toc-h2">6. 販売者情報（開示ルール）</a>
+<a href="#7-23url2026-05-02" class="toc-h2">7. 2通目テンプレ（3URL版・2026-05-02改訂）</a>
+<a href="#8-ec" class="toc-h2">8. EC返答テンプレ（購入前/購入後の問い合わせ）</a>
+<a href="#9-ng" class="toc-h2">9. ⚠️ NG表現リスト</a>
+<a href="#_8" class="toc-h2">付録 チェックリスト</a>
+<a href="#_12" class="toc-h2">詳細・自動化・スプシ運用は？</a>
+    </div>
+  </aside>
+  <main>
+    <header class="title">
+      <h1>ランスポ営業メール 即引きリファレンス v1.0 light</h1>
+      <div class="meta">最終更新: 2026-05-01 ｜ 対象: くみ・フジ・パパ（人間用簡略版）</div>
+      <div class="badges">
+<span class="badge">👤 人間用</span>
+<span class="badge">⚠️ 即引き</span>
+<span class="badge">✅ テンプレ</span>
+      </div>
+    </header>
+    <div id="content">
+<h1 id="_1">ランスポ営業メール 即引きリファレンス（人間用）</h1>
+<p><strong>v1.0 light</strong> ｜ 最終更新: 2026-05-01 ｜ 対象: くみ・フジ・パパ（人間チーム）</p>
+<blockquote>
+<p>営業メール返信時に「すぐ見たい情報だけ」を抜粋した軽量版。
+詳細・スクリプト・スプシ運用は <strong>CC用詳細マニュアル</strong>（<code>runspo-email-manual.md</code> / <code>.html</code>）参照。</p>
+</blockquote>
+<hr />
+<h2 id="1">1. ⚠️ 送信前チェックリスト（命綱）</h2>
+<pre><code>□ 宛先メールアドレスは正しい
+□ 送信元ペルソナ（mai/chika/shuttle）は適切
+□ 件名・差出人名・署名がペルソナと一致
+□ NG表現が含まれていない（→ 第9章）
+□ 下書きまでで止める／送信は3条件揃ってから
+□ N列ステータス（DM送信済）と日時を更新
+</code></pre>
+<p><strong>送信3条件</strong>（全部揃って初めて送信実行・1つでも欠けたら下書きで止める）:
+1. <strong>明示依頼</strong> — くみが「送って」と具体指示
+2. <strong>都度事前確認</strong> — 直前に1度確認
+3. <strong>低リスク相手</strong> — 身内・関係性確立済み</p>
+<hr />
+<h2 id="2-4">2. 4垢構成と役割</h2>
+<table>
+<thead>
+<tr>
+<th>垢</th>
+<th>役割</th>
+<th>名義</th>
+<th>ブランド表記</th>
+<th>凍結リスク</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>runspo26@gmail.com</code></td>
+<td>親元（決済・仕入れ専用、直接顧客取引はしない）</td>
+<td>パパ(土井達矢)</td>
+<td>ランスポ公式</td>
+<td>❌絶対守る</td>
+</tr>
+<tr>
+<td><code>runspo.shuttle@gmail.com</code></td>
+<td>既存顧客との日常やりとり窓口</td>
+<td>mico</td>
+<td>ランスポ(mico)</td>
+<td>❌守る</td>
+</tr>
+<tr>
+<td><code>maitan11290@gmail.com</code></td>
+<td><strong>新規DM 攻め垢A</strong></td>
+<td>田中まい</td>
+<td><strong>表記なし</strong></td>
+<td>✅凍結覚悟</td>
+</tr>
+<tr>
+<td><code>chikanyan02210@gmail.com</code></td>
+<td><strong>新規DM 攻め垢B</strong></td>
+<td>佐藤ちか</td>
+<td><strong>表記なし</strong></td>
+<td>✅凍結覚悟</td>
+</tr>
+</tbody>
+</table>
+<p><strong>設計思想</strong>: 守り(runspo26/shuttle)はブランド保全、攻め(mai/chika)は捨て身。返信が返った相手にだけ「実はランスポ」と開示してshuttleへ昇格。</p>
+<hr />
+<h2 id="3-mai-chika">3. 初回テンプレ（mai / chika）</h2>
+<h3 id="mai">mai版</h3>
+<pre><code>〇〇 ご担当者さま
+
+はじめまして、愛知でバドミントンをしているmaiと申します。
+
+最近のシャトルの値上げや廃盤で、お困りではないでしょうか？
+
+私たちのサークルでも悩んでいたので色々と探してみたところ
+海外の工場からノーブランド品を直接取り寄せることができました。
+良質＆良コスパで、エアロセンサ200〜700ユーザーにおすすめです。
+
+まとめて取り寄せれば私たちも輸入コストが抑えられるので、
+お裾分け仲間を増やしたくて何箇所かお声がけしてます。
+
+ご興味があれば詳細お送りできるので
+お気軽にご連絡くださいね。
+
+mai
+[連絡先]
+</code></pre>
+<h3 id="chika">chika版</h3>
+<pre><code>〇〇 ご担当者さま
+
+はじめまして、愛知でバドミントンをしているchikaと申します。
+
+最近のシャトルの値上げや廃盤で、お困りではないでしょうか？
+
+私たちのサークルでも悩んでいたので色々と探してみたところ
+海外の工場からノーブランド品を直接取り寄せることができました。
+良質＆良コスパで、エアロセンサ200〜700ユーザーにおすすめです。
+
+まとめて取り寄せれば私たちも輸入コストが抑えられるので、
+お裾分け仲間を増やしたくて何箇所かお声がけしてます。
+
+ご興味があれば詳細お送りできるので
+お気軽にご連絡くださいね。
+
+chika
+[連絡先]
+</code></pre>
+<p><strong>運用ルール</strong>: 初回DMはURL/画像添付なし（スパム判定回避）/ From名は「まい」「ちか」(姓なし) / 2垢合計1日200件まで。</p>
+<hr />
+<h2 id="4-6">4. 反応6種 → 次の一手</h2>
+<table>
+<thead>
+<tr>
+<th>反応</th>
+<th>判定基準</th>
+<th>2通目送る？</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>返信待ち</strong></td>
+<td>初期状態</td>
+<td>（送信済の状態）</td>
+</tr>
+<tr>
+<td><strong>詳細聞きたい</strong> 🟢薄</td>
+<td>「もう少し詳しく」「ラインナップは？」</td>
+<td>✅ 送る</td>
+</tr>
+<tr>
+<td><strong>サンプル希望</strong> 🟢中</td>
+<td>「試し打ちしたい」「試してみたい」</td>
+<td>✅ 送る</td>
+</tr>
+<tr>
+<td><strong>価格・数量相談</strong> 🟢濃</td>
+<td>「いくらですか」「○本欲しい」</td>
+<td>✅ 送る</td>
+</tr>
+<tr>
+<td><strong>見送り</strong> ⬜薄グレー</td>
+<td>「YONEX続ける」「今は困ってない」</td>
+<td>❌ 軽く流す</td>
+</tr>
+<tr>
+<td><strong>お断り</strong> 🟫</td>
+<td>競技違い・採用予定なし・断り明確</td>
+<td>❌ 送らない</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>緑薄/中/濃の境界で迷ったら即決OK（熱量差ほぼなし・将来集約候補）</p>
+</blockquote>
+<hr />
+<h2 id="5-ec">5. 商品・価格・送料・クーポン・EC</h2>
+<h3 id="1_1">商品ラインナップ（1ダース価格・全販路共通）</h3>
+<table>
+<thead>
+<tr>
+<th>型番</th>
+<th>グレード</th>
+<th>価格</th>
+<th>YONEX相当</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DR-10</strong></td>
+<td>初級</td>
+<td>¥3,500</td>
+<td>AS200〜300</td>
+<td>初心者・練習用</td>
+</tr>
+<tr>
+<td><strong>DR-12</strong></td>
+<td>中級</td>
+<td>¥4,000</td>
+<td>AS400</td>
+<td>中級者・部活ベーシック</td>
+</tr>
+<tr>
+<td><strong>DR-14</strong> ★</td>
+<td>中上級</td>
+<td>¥4,500</td>
+<td>AS500</td>
+<td><strong>一番人気</strong>・新標準</td>
+</tr>
+<tr>
+<td><strong>DR-15</strong></td>
+<td>上級</td>
+<td>¥5,000</td>
+<td>AS600〜700</td>
+<td>フラッグシップ ⚠️ BWF認証なし／公式大会本番不可</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_2">送料</h3>
+<table>
+<thead>
+<tr>
+<th>配送先</th>
+<th>送料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本州</td>
+<td>800円</td>
+</tr>
+<tr>
+<td>北海道・沖縄</td>
+<td>1,500円</td>
+</tr>
+<tr>
+<td>35,000円以上ご購入</td>
+<td><strong>送料無料</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>営業特例</strong>: 初回購入はクーポン <code>RUNSPO1</code> で送料無料。</p>
+<h3 id="_3">初回購入クーポン</h3>
+<ul>
+<li><strong>コード</strong>: <code>RUNSPO1</code></li>
+<li><strong>内容</strong>: 送料無料（初回限定・1人1回）</li>
+<li><strong>有効期限</strong>: 2026-04-28 〜 2026-12-31</li>
+<li><strong>配布チャネル</strong>: 公式LINE / Instagram / 営業メール（2026-04-28追加）</li>
+</ul>
+<h3 id="_4">決済方法</h3>
+<p>クレジットカード(VISA/Master/AMEX/Discover/JCB)・Apple Pay・Google Pay<br />
+❌ 銀行振込・代引きは今後追加予定</p>
+<h3 id="_5">返品ポリシー（強気）</h3>
+<ul>
+<li>❌ お客様都合返品 = <strong>完全シャットアウト</strong></li>
+<li>✅ 不良品のみ：到着後 <strong>24時間以内</strong> ／写真複数枚／注文番号必須</li>
+</ul>
+<h3 id="ec-url">EC URL</h3>
+<p><strong>公開</strong>: https://runspo.square.site/  （2026-04-28公開済み）</p>
+<hr />
+<h2 id="6">6. 販売者情報（開示ルール）</h2>
+<h3 id="4">開示する4項目（電話番号は非開示）</h3>
+<pre><code>【ランスポ 販売者情報】
+
+屋号           : ランスポ
+運営責任者     : 土井達矢
+所在地         : 〒471-0048 愛知県豊田市高崎町欠ノ上23-15 CAMELOT101号室
+連絡先メール   : runspo.shuttle@gmail.com
+</code></pre>
+<p><strong>EC公開後の運用</strong>: 個別文章で4項目並べる代わりに「販売者情報は弊社EC（https://runspo.square.site/）にてご確認ください」のURL一発返信に統一。</p>
+<hr />
+<h2 id="7-23url2026-05-02">7. 2通目テンプレ（3URL版・2026-05-02改訂）</h2>
+<h3 id="_6">基本テンプレ</h3>
+<pre><code>〇〇さま、お返事いただきありがとうございます。
+シャトルの値上げ、大変ですよね。
+
+詳細をお送りしますので、良ければ検討されてみてください
+1ダース¥3,500〜¥5,000 の 4グレード展開です
+
+▼ホームページはこちら
+https://runspo-lp.vercel.app
+各グレードの詳細を紹介しています
+
+▼購入希望ならこちら
+https://runspo.square.site/
+クーポン「RUNSPO1」で初回送料無料になります
+
+▼メルカリ
+https://jp.mercari.com/user/profile/692782284
+手数料が乗る分、少し価格が上がります
+
+
+別の工場からもサンプル取り寄せ中です。
+商品開拓を続けて、都度ベストなシャトルをご紹介したいなと。
+
+今後もアンテナ張りつつ楽しんで活動します。
+ご一緒に、末長くバドミントンを続けられれば嬉しいです。
+</code></pre>
+<h3 id="_7">文章の順番（変えない）</h3>
+<ol>
+<li>冒頭挨拶＋反応への共感（短く）</li>
+<li>価格レンジ・グレード数（1ダース ¥3,500〜¥5,000）</li>
+<li><strong>▼ホームページ（LP）</strong> ← 詳細を比較したい人向け</li>
+<li><strong>▼購入希望（EC）+ クーポン</strong></li>
+<li><strong>▼メルカリ</strong> ← 個人取引に不安がある人の保険</li>
+<li>商品開拓姿勢の語り（信頼構築）</li>
+<li>末長く・活動継続の締め</li>
+</ol>
+<hr />
+<h2 id="8-ec">8. EC返答テンプレ（購入前/購入後の問い合わせ）</h2>
+<h3 id="81">8.1 「販売者情報を見たい」</h3>
+<pre><code>ご連絡ありがとうございます。
+弊社の販売者情報は下記のECサイトの「特定商取引法に基づく表記」よりご確認いただけます。
+
+https://runspo.square.site/
+
+ご質問があればお気軽にお声かけください。
+</code></pre>
+<h3 id="82">8.2 「決済方法は？」</h3>
+<pre><code>クレジットカード（VISA/Master/AMEX/Discover/JCB）、Apple Pay、Google Payに対応しています。
+銀行振込・代引きは今後追加予定です。
+</code></pre>
+<h3 id="83">8.3 「返品したい」(不良品)</h3>
+<pre><code>ご連絡ありがとうございます。
+不良品の場合は商品到着後24時間以内にご連絡をお願いいたします。
+お手数ですが、以下の情報をお送りください：
+・注文番号
+・お名前
+・不良箇所の写真（複数枚）
+
+確認次第、代替品交換または返金にて対応いたします。
+</code></pre>
+<h3 id="84">8.4 「返品したい」(お客様都合) ⚠️</h3>
+<pre><code>申し訳ございませんが、お客様都合のご返品は対応しておりません。
+何卒ご了承いただけますと幸いです。
+</code></pre>
+<h3 id="85">8.5 「クーポン使えますか？」</h3>
+<pre><code>ご質問ありがとうございます。
+初めてのお客様限定で送料無料クーポン「RUNSPO1」をご利用いただけます。
+チェックアウト画面のクーポンコード入力欄にご入力ください。
+有効期限は2026年12月31日までです。
+</code></pre>
+<hr />
+<h2 id="9-ng">9. ⚠️ NG表現リスト</h2>
+<table>
+<thead>
+<tr>
+<th>表現</th>
+<th>可否</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「ヨネックスのエアロセンサ200〜700<strong>相当</strong>」</td>
+<td>✅ OK（慎重に）</td>
+</tr>
+<tr>
+<td>「エアロセンサと<strong>同じ</strong>」（断定比較）</td>
+<td>❌ NG</td>
+</tr>
+<tr>
+<td>「SNOWPEAK と同仕様・同OEM」</td>
+<td>❌ NG（顧客返信絶対禁止）</td>
+</tr>
+<tr>
+<td>「公式大会本番で使える」「BWF認証級」</td>
+<td>❌ NG</td>
+</tr>
+<tr>
+<td>「BWF公認規格と同じ工場で製造」</td>
+<td>✅ 事実情報として伝達OK（断定比較・性能同一の主張はNG）</td>
+</tr>
+<tr>
+<td>「最高品質」「業界最安」「世界中で愛用」「プロ仕様」</td>
+<td>❌ NG（根拠なし）</td>
+</tr>
+</tbody>
+</table>
+<p>実証データを求められたら：「現在ユーザー実績を蓄積中」と正直に返す。</p>
+<hr />
+<h2 id="_8">付録 チェックリスト</h2>
+<h3 id="_9">送信前</h3>
+<pre><code>□ 宛先・送信元ペルソナが正しい
+□ NG表現が含まれていない
+□ デフォルト下書き止め（送信3条件揃ったか）
+□ オーナー検証済み
+</code></pre>
+<h3 id="_10">返信下書き作成前</h3>
+<pre><code>□ 受信メールを反応6分類のどれに当てはめるか確定
+□ 個別案件か（標準テンプレで返せるか）判定
+□ 標準テンプレならそのまま下書き化
+□ 個別案件ならCC対話 → くみ確認 → 下書き化
+□ ~/Desktop/&lt;日付&gt;_&lt;相手&gt;.txt にも書き出す
+</code></pre>
+<h3 id="_11">週次運用</h3>
+<pre><code>□ Gmailラベル付け（くみ）→ 朝10/夜18にR1自動更新
+□ R1の「要対応」を確認・返信
+□ bounce確認（mailer-daemon検索）→ N列除外+R列メモ
+□ 2通目送信対象一覧化
+□ 押さえ表示在庫の見直し
+</code></pre>
+<hr />
+<h2 id="_12">詳細・自動化・スプシ運用は？</h2>
+<p>→ <strong>CC用詳細マニュアル</strong> <code>runspo-email-manual.md</code> / <code>.html</code> を参照
+（リード抽出ルール / 反応分類ロジック / R1自動同期パイプライン / スプシ19列定義 / ファイルパス一覧 / スクリプト一覧 等）</p>
+<hr />
+<p><strong>この軽量版ここまで。</strong><br />
+更新時は元MD（<code>runspo-email-manual.md</code>）を編集 → 該当抜粋をこちらに反映 → <code>./build.sh</code> でHTML再生成。</p>
+    </div>
+  </main>
+</div>
+<button class="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="トップへ">↑</button>
+<script>
+const headings = document.querySelectorAll('#content h1, #content h2');
+const tocLinks = document.querySelectorAll('#toc a');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      tocLinks.forEach(a => a.classList.remove('active'));
+      const link = document.querySelector('#toc a[href="#' + e.target.id + '"]');
+      if (link) link.classList.add('active');
+    }
+  });
+}, { rootMargin: '-100px 0px -70% 0px' });
+headings.forEach(h => observer.observe(h));
+
+const btn = document.querySelector('.scroll-top');
+window.addEventListener('scroll', () => {
+  btn.classList.toggle('visible', window.scrollY > 400);
+});
+</script>
+</body>
+</html>
