@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><title>Obsidian導入ガイド | ランスポ</title>
+<style>
+body{font-family:-apple-system,"Hiragino Sans",sans-serif;max-width:780px;margin:30px auto;padding:0 24px;color:#222;line-height:1.85;background:#fafafa;font-size:15.5px}
+h1{border-bottom:3px solid #1a1e2e;padding-bottom:10px;color:#1a1e2e;font-size:28px}
+h2{margin-top:44px;border-left:6px solid #00ba88;padding-left:14px;color:#1a1e2e;font-size:21px;background:#f0faf6;padding-top:6px;padding-bottom:6px}
+h3{color:#00ba88;font-size:17px;margin-top:24px}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+th,td{border:1px solid #e0e0e0;padding:11px 13px;text-align:left;vertical-align:top}
+th{background:#1a1e2e;color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#fafafa}
+code{background:#f0f0f0;padding:2px 6px;border-radius:3px;font-size:90%;color:#c7254e;font-family:"SF Mono",Monaco,monospace}
+pre{background:#1a1e2e;color:#a6e22e;padding:18px;border-radius:8px;overflow-x:auto;font-size:13.5px;line-height:1.6}
+pre code{background:transparent;color:inherit;padding:0}
+blockquote{border-left:5px solid #00ba88;background:#f0faf6;padding:12px 18px;color:#222;margin:18px 0;font-size:17px;font-weight:500;border-radius:0 6px 6px 0}
+hr{border:none;border-top:1px dashed #ccc;margin:34px 0}
+strong{color:#1a1e2e;font-weight:700}
+ul,ol{margin:10px 0;padding-left:26px}
+li{margin:6px 0}
+.banner{background:#fff3cd;border:1px solid #ffc107;padding:14px 18px;border-radius:8px;margin-bottom:30px;font-size:14.5px;line-height:1.6}
+em{color:#888;font-style:normal;font-size:13px}
+</style></head><body>
+<div class="banner">📘 <strong>ランスポチーム共有用ガイド</strong>　2026-05-11作成 / 内部限定共有・URL拡散NG</div>
+<h1>Obsidian導入ガイド</h1>
+<p><strong>作成日: 2026-05-11</strong>
+<strong>対象: 3CC（各担当CC）+ メンバー全員</strong></p>
+<hr />
+<h2>0. このドキュメントは何？</h2>
+<ul>
+<li>ランスポのチーム共有フォルダを、<strong>Obsidianというアプリで見やすく使えるようにする</strong>ための説明</li>
+<li>既存のフォルダはそのまま。<strong>見方が変わるだけ</strong></li>
+</ul>
+<hr />
+<h2>1. Obsidianって何？</h2>
+<p>ひとことで言うと:</p>
+<blockquote>
+<p><strong>「メモを書く・読む・つなげる」専用のアプリ</strong></p>
+</blockquote>
+<p>イメージ:</p>
+<ul>
+<li>FinderみたいにフォルダのMDファイル一覧が見える</li>
+<li>クリックすると中身が<strong>綺麗に整形されて表示</strong>される</li>
+<li>メモとメモを<strong>リンクでつなげられる</strong></li>
+<li>リンクの繋がりを<strong>全体図（グラフ）で見える</strong></li>
+</ul>
+<hr />
+<h2>2. 既存ツールと何が違うの？</h2>
+<table>
+<thead>
+<tr>
+<th>ツール</th>
+<th>役割</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Notion</strong></td>
+<td>クラウドに保存。チーム共有が前提</td>
+</tr>
+<tr>
+<td><strong>Discord</strong></td>
+<td>チャットでやり取り</td>
+</tr>
+<tr>
+<td><strong>GitHub</strong></td>
+<td>データの保管庫（ネット上）</td>
+</tr>
+<tr>
+<td><strong>Googleスプシ</strong></td>
+<td>表・数字・集計</td>
+</tr>
+<tr>
+<td><strong>Finder</strong></td>
+<td>ファイル探すだけ</td>
+</tr>
+<tr>
+<td><strong>Obsidian</strong></td>
+<td><strong>メモを読む・書く・つなげる</strong></td>
+</tr>
+</tbody>
+</table>
+<p>ポイント:</p>
+<ul>
+<li>ランスポは <strong>GitHubを保管庫として使ってる</strong> → Notion要らない</li>
+<li>Discordは会話用 → Obsidianは記録用 → <strong>役割が違う</strong></li>
+<li>スプシは数字用 → Obsidianは文章用 → <strong>住み分け</strong></li>
+<li>Finderよりずっと使いやすい</li>
+</ul>
+<hr />
+<h2>3. 何をどこに置く？（3つの使い分け）</h2>
+<table>
+<thead>
+<tr>
+<th>内容</th>
+<th>どこに置く</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数字・件数・集計</td>
+<td><strong>スプシ</strong>（今まで通り）</td>
+</tr>
+<tr>
+<td>文章で考えること（所感・気づき）</td>
+<td><strong>Obsidian</strong></td>
+</tr>
+<tr>
+<td>チームのルール・マニュアル</td>
+<td><strong>Obsidian</strong></td>
+</tr>
+</tbody>
+</table>
+<p>→ <strong>スプシをObsidianに移すわけじゃない</strong>。役割で使い分けるだけ。</p>
+<hr />
+<h2>4. データはどこにある？</h2>
+<ul>
+<li>ファイル本体は今まで通り <strong><code>~/Desktop/runspo/runspo-team/</code></strong> にある</li>
+<li>これは GitHub と同期されてる既存フォルダ</li>
+<li><strong>Obsidianは、このフォルダを綺麗に見せるだけ</strong></li>
+<li>各自の見た目設定（色・プラグイン）は同期されない → <strong>他の人の環境に影響しない</strong></li>
+</ul>
+<hr />
+<h2>5. 入れ方（コマンド一発）</h2>
+<p>各担当CCで下のコマンドを順に実行するだけ:</p>
+<pre><code class="language-bash"># 1. アプリをインストール
+brew install --cask obsidian
+
+# 2. セキュリティ確認を解除
+sudo xattr -dr com.apple.quarantine /Applications/Obsidian.app
+
+# 3. 起動
+open /Applications/Obsidian.app
+</code></pre>
+<p>起動後の操作（1回だけ）:</p>
+<ol>
+<li>「フォルダを開く」を選択</li>
+<li><code>~/Desktop/runspo/runspo-team/</code> を指定</li>
+<li>完了</li>
+</ol>
+<hr />
+<h2>6. 便利なショートカット</h2>
+<table>
+<thead>
+<tr>
+<th>操作</th>
+<th>ショートカット</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ファイル名で探す</td>
+<td><code>⌘ + O</code></td>
+</tr>
+<tr>
+<td>全文検索</td>
+<td><code>⌘ + ⇧ + F</code></td>
+</tr>
+<tr>
+<td>見出しから探す</td>
+<td><code>⌘ + ⇧ + O</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. 守ってほしいルール</h2>
+<h3>🚨 やってはいけないこと</h3>
+<ul>
+<li>❌ ファイルを <strong>勝手に移動しない</strong></li>
+<li>❌ ファイル名を <strong>勝手に変えない</strong></li>
+<li>❌ ファイルを <strong>勝手に統合しない</strong></li>
+</ul>
+<h3>なぜ？</h3>
+<ul>
+<li>3CCそれぞれの自動化スクリプトに、<strong>今のファイル名・場所が書かれている</strong></li>
+<li>勝手に動かすと <strong>他の人の自動化が壊れる</strong></li>
+</ul>
+<h3>整理したい時は？</h3>
+<ol>
+<li><strong>担当CCに相談</strong></li>
+<li>影響する場所を全部チェック</li>
+<li>3CCで合意</li>
+<li>一気に整理</li>
+<li>各CCに連絡</li>
+</ol>
+<p>→ <strong>一人で動かさない。必ず担当CC経由</strong></p>
+<hr />
+<h2>8. 3ヶ月後に振り返る</h2>
+<p>2026-08頃に下の3点でチェック:</p>
+<ul>
+<li>✅ 放置案件が減ったか</li>
+<li>✅ 「Obsidianで見たから気づいた」が出たか</li>
+<li>✅ 各メンバーが自然と開いているか</li>
+</ul>
+<p>→ 結果次第で <strong>続ける / やめる / 広げる</strong> を決める</p>
+<hr />
+<h2>9. よくある質問</h2>
+<p><strong>Q. なんでNotionじゃダメなの？</strong>
+→ ランスポは既にGitHubで共有できてる。データの置き場を増やしたくない。</p>
+<p><strong>Q. Discordと役割かぶってない？</strong>
+→ 違う。Discord=会話、Obsidian=記録。</p>
+<p><strong>Q. GitHubと何が違うの？</strong>
+→ GitHubはネット上の保管庫。Obsidianはパソコン上の見やすいビューア。</p>
+<p><strong>Q. スプシは消すの？</strong>
+→ 消さない。数字はスプシ最強。Obsidianは文章用。</p>
+<p><strong>Q. 難しくない？</strong>
+→ 普段GitHubで書いてるメモと同じ書き方。新しい記法は無し。</p>
+<hr />
+<h2>10. 困ったら</h2>
+<ul>
+<li>操作で迷ったら <strong>担当CCに聞く</strong></li>
+<li>整理したくなったら <strong>担当CCに相談</strong>（自分でやらない）</li>
+</ul>
+<hr />
+<p><em>このガイドは2026-05-11時点の説明。運用しながら追記していく。</em></p></body></html>
